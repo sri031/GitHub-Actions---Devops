@@ -1,0 +1,13 @@
+name: 01-understanding contexts 
+on: push 
+jobs:
+    first-context-job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: to check the github context 
+              run: echo "This Event is triggerd by ${{github.event_name}} event"
+    second-to_print_name-job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: to print time 
+              run: time 
