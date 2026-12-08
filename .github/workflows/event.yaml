@@ -1,0 +1,15 @@
+name: events_demo
+on:
+   push:
+   pull_request:
+   workflow_dispatch:
+jobs:
+  To_test_trigger_events:
+    runs-on: ubuntu-latest
+    steps:
+      - name: to display runner details 
+        run: |
+            echo "Runner Name:" $RUNNER_NAME
+            echo "Runner OS:" $Runner_OS
+            
+
