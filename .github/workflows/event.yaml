@@ -10,7 +10,7 @@ jobs:
       - name: to display runner details 
         run: |
             echo "Runner Name:" $RUNNER_NAME
-            echo "Runner OS:" $Runner_OS
+            echo "Runner OS:" $Runner_os
             echo "Runner Architechture:" $RUNNER_ARCH
   To_Test_trigger_windows:
      runs-on: windows-latest
@@ -20,6 +20,6 @@ jobs:
         shell: bash
         run: |
             echo "Runner Name:" $RUNNER_NAME
-            echo "Runner OS:" $Runner_OS
+            echo "Runner OS:" $Runner_os
             echo "Runner Architechture:" $RUNNER_ARCH             
 
