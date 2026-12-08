@@ -21,5 +21,12 @@ jobs:
         run: |
             echo "Runner Name:" $RUNNER_NAME
             echo "Runner OS:" $Runner_os
-            echo "Runner Architechture:" $RUNNER_ARCH             
+            echo "Runner Architechture:" $RUNNER_ARCH
+            
+  To_Check_Docker_Version:
+     needs: To_Test_trigger_windows
+     runs-on: ubuntu-latest
+     steps:
+        - name: To check docker version
+          run: docker --version           
 
