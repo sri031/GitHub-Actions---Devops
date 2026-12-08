@@ -12,4 +12,14 @@ jobs:
             echo "Runner Name:" $RUNNER_NAME
             echo "Runner OS:" $Runner_OS
             echo "Runner Architechture:" $RUNNER_ARCH
+  To_Test_trigger_windows:
+     runs-on: windows-latest
+     
+     steps:
+      - name: to display runner details 
+        shell: bash
+        run: |
+            echo "Runner Name:" $RUNNER_NAME
+            echo "Runner OS:" $Runner_OS
+            echo "Runner Architechture:" $RUNNER_ARCH             
 
