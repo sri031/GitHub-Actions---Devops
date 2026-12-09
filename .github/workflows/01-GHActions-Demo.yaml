@@ -6,10 +6,20 @@ jobs:
         steps:
             - name: To check out the code
               uses: actions/checkout@v6
-            - name: To Build Docker Image 
-              run: docker build -t flaskapp:1.11 .
+            - name: To login Docker hub 
+              uses: docker/login-action@v4 
+              with:
+                username: ${{vars.USERNAME}}
+                password: ${{secrets.PASSWORD}}     
+            - name: To build and push image 
+              uses: docker/build-push-action@v7
+              with:
+                context: .
+                push: true 
+                tag: sri032/cwvj-demo:v1.0
             - name: To run the container from image 
-              run: docker run -p 5000:5000 -d --name democontainer flaskapp:1.11
+              run: docker run -p 5000:5000 -d --name democontainer sri032/cwvj-demo:v1.0             
+                   
             - name: smoke test
               run: |
                 sleep 5
