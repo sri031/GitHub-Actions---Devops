@@ -11,15 +11,13 @@ jobs:
               with:
                 username: ${{vars.USERNAME}}
                 password: ${{secrets.PASSWORD}} 
-            - name: Set up Docker Buildx
-              uses: docker/setup-buildx-action@v4
 
             - name: To build and push image 
               uses: docker/build-push-action@v7
               with:
                 context: .
                 push: true 
-                tag: sri032/cwvj-demo:v1.0
+                tags: sri032/cwvj-demo:v1.0
             - name: To run the container from image 
               run: docker run -p 5000:5000 -d --name democontainer sri032/cwvj-demo:v1.0             
                    
