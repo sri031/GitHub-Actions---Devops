@@ -6,8 +6,8 @@ jobs:
         steps:
             - name: To install Docker
               run: |
-                sudo apt update 
-                suod apt install docker.io 
+                su -i
+                apt install docker.io 
                 docker --version 
 
             - name: To check out the code
