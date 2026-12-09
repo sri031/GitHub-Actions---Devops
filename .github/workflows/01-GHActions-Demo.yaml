@@ -4,12 +4,6 @@ jobs:
     first-job-forbuildingpythonapp:
         runs-on: ubuntu-latest
         steps:
-            - name: To install Docker
-              run: |
-                su -i
-                apt install docker.io 
-                docker --version 
-
             - name: To check out the code
               uses: actions/checkout@v6
             - name: To Build Docker Image 
