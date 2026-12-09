@@ -7,7 +7,7 @@ jobs:
             - name: To check out the code
               uses: actions/checkout@v6
             - name: To Build Docker Image 
-              run: docker build -t flaskapp:1.11
+              run: docker build -t flaskapp:1.11 .
             - name: To run the container from image 
               run: docker run -p 5000:5000 --name flaskapp:1.11
             - name: To perform smoke test
