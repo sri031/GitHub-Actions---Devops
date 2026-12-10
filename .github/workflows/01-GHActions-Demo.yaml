@@ -1,5 +1,19 @@
 name: 01-Demo-Project
-on: push 
+on: 
+  push:
+   paths:
+    - 'app/**'
+    - 'docker/**'
+   branches:
+    - 'feature'
+    - 'bugfix/**'
+
+  pull_request:
+    types:
+      - opened  
+      - reopened
+      - synchronize
+
 jobs:
     first-job-forbuildingpythonapp:
         runs-on: ubuntu-latest
